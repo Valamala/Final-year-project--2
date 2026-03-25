@@ -87,8 +87,8 @@ This project focuses on evaluating the **clinical reliability (calibration)** of
 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
-cd <repo-name>
+git clone <https://github.com/Valamala/Final-year-project--2>
+cd <Final year project-2>
 ```
 
 2. Install dependencies
